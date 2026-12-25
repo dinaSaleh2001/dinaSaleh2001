@@ -72,6 +72,5 @@ Teaching programming fundamentals and practical computer skills to beginner and 
 
 ### 📫 Connect With Me
 
-* LinkedIn: [[Dina Saleh](https://www.linkedin.com/in/dina-saleh-a815b8249/](https://www.linkedin.com/in/dina-saleh-a815b8249?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+* LinkedIn: [Dina Saleh](https://www.linkedin.com/in/dina-saleh-a815b8249/)
 * GitHub: [dinaSaleh2001](https://github.com/dinaSaleh2001)
-*
