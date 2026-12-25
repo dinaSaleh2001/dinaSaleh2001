@@ -4,6 +4,8 @@
 
 I build mobile applications with Flutter and Dart, with a focus on clean, maintainable code and interfaces that are easy to use. I hold a B.Sc. in Information Technology from Beni-Suef University, and I teach programming at ITI Center.
 
+**Currently learning:** Java and Spring Boot for backend development and enterprise integration.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dina_Saleh-0A66C2?style=flat-square)](https://www.linkedin.com/in/dina-saleh-a815b8249/)
 
 ## Featured Projects
