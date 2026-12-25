@@ -55,7 +55,7 @@ A Flutter application designed to help deaf users communicate through speech-to-
 
 A movie application using the TMDB API with movie and famous-person data, favorites, and light/dark mode.
 
-*Technologies:* Flutter • Dart • BLoC • REST API • SharedPreferences
+*Technologies:* Flutter • Dart • Provider • REST API • SharedPreferences
 
 ### 🎓 Education
 
