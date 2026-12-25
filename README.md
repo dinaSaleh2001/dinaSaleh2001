@@ -1,76 +1,54 @@
-# Hi, I'm Dina Saleh 👋
+# Dina Saleh
 
-### Software Engineer | Flutter Developer
+**Software Engineer · Flutter Developer**
 
-I'm a Software Engineer and Flutter Developer with a B.Sc. in Information Technology from Beni-Suef University.
+I build mobile applications with Flutter and Dart, with a focus on clean, maintainable code and interfaces that are easy to use. I hold a B.Sc. in Information Technology from Beni-Suef University, and I teach programming at ITI Center.
 
-I enjoy building reliable, scalable, and user-friendly applications with a focus on clean and maintainable code.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dina_Saleh-0A66C2?style=flat-square)](https://www.linkedin.com/in/dina-saleh-a815b8249/)
 
-### 🛠️ Tech Stack
+## Featured Projects
 
-*Mobile Development*
+### [DEAF SAVER](https://github.com/dinaSaleh2001/DEAFSAVER-APP)
 
-* Flutter
-* Dart
-* Cubit / BLoC
-* MVVM
-* Clean Architecture
+A mobile app that helps deaf and hard-of-hearing users communicate and stay safe. It offers speech-to-text, text-to-speech, sound classification, and emergency alerts with the user's location.
 
-*Programming*
+- Graduation project, graded A+, where I worked as Mobile Developer
+- Among the university's top five distinguished graduation projects
+- Nominated for the Damietta Scientific Olympiad Competition
 
-* Object-Oriented Programming
-* Data Structures & Algorithms
-* C++
-* Java
-* Python
+`Flutter` `Dart` `Cubit` `Firebase` `REST APIs`
 
-*Backend & APIs*
+### [Souqi](https://github.com/dinaSaleh2001/souqi_ecommerce_app)
 
-* REST APIs
-* Firebase
-* API Integration
-* Postman
+An e-commerce app with product categories, search, favorites, a cart, and a checkout flow in a responsive interface.
 
-*Tools*
+`Flutter` `Dart` `Provider`
 
-* Git & GitHub
-* VS Code
-* Microsoft Office
+### [MovieTime](https://github.com/dinaSaleh2001/Movietime-App)
 
-### 🚀 Featured Projects
+An app for browsing trending movies, TV shows, and people through the TMDB API, with favorites and a light and dark mode.
 
-#### 🛒 Souqi – E-Commerce App
+`Flutter` `Dart` `Provider` `REST APIs` `SharedPreferences`
 
-Flutter e-commerce application featuring product browsing, categories, favorites, cart, checkout, seller information, ratings, and responsive UI.
+## Technical Skills
 
-*Technologies:* Flutter • Dart • Provider • REST APIs
+| Area | Skills |
+| --- | --- |
+| **Mobile** | Flutter, Dart, Cubit / BLoC, Provider |
+| **Architecture** | MVVM, Clean Architecture, OOP |
+| **Backend and APIs** | REST APIs, Firebase, Postman |
+| **Languages** | Dart, Java, Python, C++ |
+| **Foundations** | Data Structures and Algorithms |
+| **Tools** | Git, GitHub, VS Code |
 
-#### 🧏 DEAF SAVER
+## Experience
 
-A Flutter application designed to help deaf users communicate through speech-to-text, text-to-speech, sound classification, and emergency location notifications.
-
-*Technologies:* Flutter • Dart • Firebase • APIs • Machine Learning
-
-#### 🎬 MovieTime
-
-A movie application using the TMDB API with movie and famous-person data, favorites, and light/dark mode.
-
-*Technologies:* Flutter • Dart • Provider • REST API • SharedPreferences
-
-### 🎓 Education
-
-*B.Sc. in Information Technology*
-Faculty of Computer and Artificial Intelligence – Beni-Suef University
-2021 – 2024
-
-### 👩‍🏫 Experience
-
-*Programming Instructor – ITI Center*
-El-Wasta, Egypt | Since September 2024
+**Programming Instructor, ITI Center** · El-Wasta, Egypt · September 2024 – Present
 
 Teaching programming fundamentals and practical computer skills to beginner and intermediate students.
 
-### 📫 Connect With Me
+## Education
 
-* LinkedIn: [Dina Saleh](https://www.linkedin.com/in/dina-saleh-a815b8249/)
-* GitHub: [dinaSaleh2001](https://github.com/dinaSaleh2001)
+**B.Sc. in Information Technology** · Beni-Suef University · 2021 – 2024
+
+Faculty of Computer and Artificial Intelligence
