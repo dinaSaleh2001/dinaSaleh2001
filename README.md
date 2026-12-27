@@ -10,6 +10,26 @@ I build mobile applications with Flutter and Dart, with a focus on clean, mainta
 
 ## Featured Projects
 
+### [Order Processing Microservices](https://github.com/dinaSaleh2001/order-processing-microservices)
+
+Three Spring Boot services that place an order through Kafka events. If the payment fails, the reserved stock is released automatically.
+
+- Choreographed saga, transactional outbox, and idempotent consumers
+- One PostgreSQL database per service
+- GitHub Actions runs the tests, then starts the whole stack and checks three order scenarios
+
+`Java 21` `Spring Boot` `Apache Kafka` `PostgreSQL` `Docker` `Testcontainers`
+
+### [Bank Integration Hub](https://github.com/dinaSaleh2001/bank-integration-hub)
+
+An integration layer between REST clients and a simulated SOAP core banking system. It records each transfer in PostgreSQL and publishes the result to IBM MQ.
+
+- Idempotency keys, so a repeated request does not move money twice
+- Retries for connection problems, and an outbox that keeps events safe while the queue is down
+- Contract-first SOAP service generated from an XSD
+
+`Java 21` `Spring Boot` `REST` `SOAP` `IBM MQ` `PostgreSQL` `Docker`
+
 ### [DEAF SAVER](https://github.com/dinaSaleh2001/DEAFSAVER-APP)
 
 A mobile app that helps deaf and hard-of-hearing users communicate and stay safe. It offers speech-to-text, text-to-speech, sound classification, and emergency alerts with the user's location.
