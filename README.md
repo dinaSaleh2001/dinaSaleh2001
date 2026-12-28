@@ -2,7 +2,7 @@
 
 **Software Engineer · Flutter Developer**
 
-I build mobile applications with Flutter and Dart, with a focus on clean, maintainable code and interfaces that are easy to use. I hold a B.Sc. in Information Technology from Beni-Suef University, and I teach programming at ITI Center.
+I build mobile applications with Flutter and Dart, with a focus on clean, maintainable code and interfaces that are easy to use. I hold a B.Sc. in Information Technology from Beni-Suef University, and I taught programming at ITI Center.
 
 **Currently learning:** Java and Spring Boot for backend development and enterprise integration.
 
@@ -65,9 +65,9 @@ An app for browsing trending movies, TV shows, and people through the TMDB API, 
 
 ## Experience
 
-**Programming Instructor, ITI Center** · El-Wasta, Egypt · September 2024 – Present
+**Programming Instructor, ITI Center** · El-Wasta, Egypt · September 2024 – December 2025
 
-Teaching programming fundamentals and practical computer skills to beginner and intermediate students.
+Taught programming fundamentals and practical computer skills to beginner and intermediate students.
 
 ## Education
 
